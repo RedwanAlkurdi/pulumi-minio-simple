@@ -1,0 +1,7 @@
+name: minio-simple
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+description: Minimal MinIO bucket example

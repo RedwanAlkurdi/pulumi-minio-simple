@@ -1,0 +1,2 @@
+pulumi>=3
+pulumi_minio>=0.16.4
